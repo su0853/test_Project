@@ -1,0 +1,30 @@
+# dependencies
+node_modules/
+
+# build outputs
+dist/
+build/
+.vite/
+.vite-temp/
+
+# env files
+.env
+.env.local
+.env.*
+!.env.example
+!.env.local.example
+
+# ETL data (keep scripts/docs only)
+ETL/raw/
+ETL/all_raw/
+ETL/cleaned/
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# system
+.DS_Store
+Thumbs.db
